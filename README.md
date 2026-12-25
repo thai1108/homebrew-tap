@@ -3,7 +3,9 @@
 Homebrew casks for apps by thai1108.
 
 ```sh
-brew install --cask thai1108/tap/disk-cleaner
+brew tap thai1108/tap
+brew trust thai1108/tap   # recent Homebrew only
+brew install --cask <cask>
 ```
 
 | Cask | App |
